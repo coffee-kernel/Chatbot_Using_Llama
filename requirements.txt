@@ -1,0 +1,9 @@
+gradio
+transformers
+AutoTokenizer
+AutoModelForCausalLM
+BitsAndBytesConfig
+torch
+os
+requests
+huggingface_hub
