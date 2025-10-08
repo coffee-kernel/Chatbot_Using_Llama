@@ -26,10 +26,12 @@ def generate_response(message, history):
     payload = {
         "messages": messages,
         "model": "meta-llama/Llama-3.1-8B-Instruct",
-        "max_tokens": 150,  # Short for speed
+        "max_tokens": 512,  # Short for speed
         "temperature": 0.7,
-        "stream": False
+        "stream": False,
+        "stop": ["<|eot_id|>"]
     }
+    
     response = requests.post(API_URL, headers=HEADERS, json=payload)
     if response.status_code == 200:
         result = response.json()
