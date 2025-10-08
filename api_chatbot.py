@@ -26,7 +26,7 @@ def generate_response(message, history):
     payload = {
         "messages": messages,
         "model": "meta-llama/Llama-3.1-8B-Instruct",
-        "max_tokens": 512,  # Short for speed
+        "max_tokens": 512,  # Adjust token
         "temperature": 0.7,
         "stream": False,
         "stop": ["<|eot_id|>"]
